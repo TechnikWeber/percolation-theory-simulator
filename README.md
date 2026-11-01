@@ -13,6 +13,8 @@ theory. Plain HTML, CSS and JavaScript — no back end, nothing to install.
 
 👉 **[Try it](https://technikweber.github.io/percolation-theory-simulator/)**
 
+![At 62 % density one bite infects 81 % of the map; the experiment curve jumps from 0 to 100 % at 59.27 %](docs/screenshot.png)
+
 ## What it is about
 
 Scatter people randomly across a map. A single one turns into a zombie and infects
