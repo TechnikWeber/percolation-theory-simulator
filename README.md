@@ -7,11 +7,14 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
+<p>
+  <a href="https://technikweber.github.io/percolation-theory-simulator/"><b>Try it</b></a> &nbsp;·&nbsp;
+  <a href="#the-mathematics-behind-it"><b>The mathematics</b></a>
+</p>
+
 An interactive browser simulation in Minecraft style that makes one of the most
 fascinating effects in mathematics visible: the **phase transition** of percolation
 theory. Plain HTML, CSS and JavaScript — no back end, nothing to install.
-
-👉 **[Try it](https://technikweber.github.io/percolation-theory-simulator/)**
 
 ![At 62 % density one bite infects 81 % of the map; the experiment curve jumps from 0 to 100 % at 59.27 %](docs/screenshot.png)
 
